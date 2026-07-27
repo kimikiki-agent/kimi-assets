@@ -87,7 +87,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 116 天前</div>
+                <div class="card-date">更新: 117 天前</div>
                 <div class="card-goal">作為 AgentPulse 告警與 AgentComm 人工指令之間的派工中樞，黃燈自動修復、紅燈等人工授權。</div>
             </div>
         </div>
@@ -390,40 +390,28 @@
 <h2>7. Opus 週評</h2>
 <div class="section">
 
-        <p><strong>上次審查：</strong>2026-07-13</p>
+        <p><strong>上次審查：</strong>2026-07-27</p>
         <pre>{
   "goals_review": [
     {
-      "project": "AgentChat",
-      "status": "ok",
-      "suggestion": "Phase 1 完成、成功標準已達成（intent 100%、延遲 6.2s），goals 當前階段描述準確。"
-    },
-    {
-      "project": "AgentComm",
-      "status": "ok",
-      "suggestion": "launchd 常駐穩定運行，與核心目的一致。"
-    },
-    {
       "project": "AgentCore",
       "status": "needs_update",
-      "suggestion": "當前階段寫 'Phase 1-4 + E2E + AvatarPlan 前端串接完成'，但自 s17（2026-04-12）後無新 session。user_model 短路徑設計已完成但未排入 checklist，建議在當前階段補充 'user_model 實作待排入' 並在 checklist 新增對應項目。"
+      "suggestion": "「當前階段」仍停在 Phase 1-4 完成，但 self-learning.md 計畫已建立、user_model 短路徑設計已完成。應更新當前階段描述，並將 user_model 實作分解為 checklist 項目（目前 checklist 只剩一項 Handoff 調優）。核心目的與實際方向一致，無偏離。"
     },
     {
-      "project": "AgentDispatcher",
-      "status": "ok",
-      "suggestion": "launchd 常駐穩定，與核心目的一致。"
+      "project": "AvatarPlan",
+      "status": "needs_update",
+      "suggestion": "Checklist 5/5 全部 done，但成功標準中「角色與技能可抽換：persona + skill pack 可獨立配置」無任何對應 checklist 項目。此外 broken 欄仍寫「等 Tauri a5 完成後一起修」，但 a5 已完成三個月，應新增修復 todo 或確認問題是否隨 Tauri 封裝自動解決。建議：開新 checklist phase，涵蓋 persona 抽換實裝 + broken 修復驗證。"
     },
     {
-      "project": "AgentPulse",
-      "status": "ok",
-      "suggestion": "每日學習迴圈穩定運行，與核心目的一致。Architecture C 方向已記載。"
+      "project": "AvatarController",
+      "status": "needs_update",
+      "suggestion": "「當前階段」描述為 TypeScript 實作進行中，但自 2026-04-12 後無新 session。done 記錄 EmotionMapper 已完成，checklist 1C-3 仍標 todo。PriorityMixer (1C-5) 也仍為 todo。建議同步 checklist 狀態，並評估此專案是否暫時擱置（等 AvatarPlan Phase 2）。"
     },
     {
       "project": "AgentToolkit",
       "status": "needs_update",
-      "suggestion": "當前階段寫 'agent-init 和 skill-sync 待未來開發'，但 done 記錄顯示 T003a-T005a 已於 2026-04-12 完成。需將 checklist 三項從 [todo] 更新為 [done]，並更新當前階段描述。"
-    },
-</pre>
+      "suggestion": "「當前階段」寫 agent-init 與 skill-s</pre>
 </div>
 
 <script>
