@@ -40,13 +40,46 @@
 <body>
 
 <h1>Kimi Workspace — Project Audit</h1>
-<div class="meta">最後更新：2026-08-11 | 專案數：20 | Gap 數：3 | 管線：6/12 健康</div>
+<div class="meta">最後更新：2026-08-12 | 專案數：20 | Gap 數：7 | 管線：6/12 健康</div>
 
 <div class="warning-banner">⚠️ 準確率連續 7 天低於 50%，建議人工檢視 prompt 或更新 plans/</div>
 
 <h2>1. 專案健康總覽</h2>
 <div class="cards">
 
+        <div class="card" style="border-left: 4px solid #e74c3c; background: #fde8e8">
+            <div class="card-header">
+                <span class="card-icon">🔴</span>
+                <span class="card-title">AgentCore</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 1 | pending: 1 | broken: 0</div>
+                <div class="card-date">更新: 121 天前</div>
+                <div class="card-goal">桌面常駐陪伴秘書產品的「大腦」— 能自主學習改進的 agent 引擎。</div>
+            </div>
+        </div>
+        <div class="card" style="border-left: 4px solid #e74c3c; background: #fde8e8">
+            <div class="card-header">
+                <span class="card-icon">🔴</span>
+                <span class="card-title">AvatarPlan</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 1 | pending: 0 | broken: 1</div>
+                <div class="card-date">更新: 115 天前</div>
+                <div class="card-goal">打造桌面常駐的養成型陪伴秘書產品。</div>
+            </div>
+        </div>
+        <div class="card" style="border-left: 4px solid #f39c12; background: #fef3e2">
+            <div class="card-header">
+                <span class="card-icon">🟡</span>
+                <span class="card-title">AgentPulse</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 1 | pending: 0 | broken: 0</div>
+                <div class="card-date">更新: 104 天前</div>
+                <div class="card-goal">kimi_workspace 的自我監控系統，定期偵測 agent 健康狀態、追蹤優化分數、執行排程任務並發送告警。</div>
+            </div>
+        </div>
         <div class="card" style="border-left: 4px solid #f39c12; background: #fef3e2">
             <div class="card-header">
                 <span class="card-icon">🟡</span>
@@ -54,19 +87,41 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 1 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 112 天前</div>
+                <div class="card-date">更新: 113 天前</div>
                 <div class="card-goal">kimi_workspace 的專案健康監控系統（Project Auditor）。雙層模型掃描所有專案的 goals.md vs checklist 對齊度、</div>
             </div>
         </div>
         <div class="card" style="border-left: 4px solid #f39c12; background: #fef3e2">
             <div class="card-header">
                 <span class="card-icon">🟡</span>
-                <span class="card-title">SessionHandoff</span>
+                <span class="card-title">BopomofoApp</span>
             </div>
             <div class="card-body">
-                <div class="card-stat">gaps: 2 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 115 天前</div>
-                <div class="card-goal">跨 session 工作進度管理系統，確保 session 間的上下文不丟失、交班順暢。</div>
+                <div class="card-stat">gaps: 1 | pending: 7 | broken: 0</div>
+                <div class="card-date">更新: 19 天前</div>
+                <div class="card-goal"></div>
+            </div>
+        </div>
+        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
+            <div class="card-header">
+                <span class="card-icon">🟢</span>
+                <span class="card-title">AgentToolkit</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 1 | pending: 3 | broken: 0</div>
+                <div class="card-date">更新: 121 天前</div>
+                <div class="card-goal">提供 agent 獨立運作的必備技能包：自我描述、workspace 初始化、技能同步。</div>
+            </div>
+        </div>
+        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
+            <div class="card-header">
+                <span class="card-icon">🟢</span>
+                <span class="card-title">AvatarController</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 1 | pending: 2 | broken: 0</div>
+                <div class="card-date">更新: 121 天前</div>
+                <div class="card-goal">Avatar 動畫系統的決策層，將 AgentComm/AgentPulse 事件轉換為 Rive 每幀參數輸出。</div>
             </div>
         </div>
         <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
@@ -76,7 +131,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 1 | broken: 0</div>
-                <div class="card-date">更新: 121 天前</div>
+                <div class="card-date">更新: 122 天前</div>
                 <div class="card-goal">讓 Katy 透過 Telegram 自然語言與 Kimi 雙向對話，無需走指令格式。</div>
             </div>
         </div>
@@ -87,19 +142,8 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 133 天前</div>
+                <div class="card-date">更新: 134 天前</div>
                 <div class="card-goal">作為 kimi_workspace 的統一對外通訊層，負責 Telegram / Discord 雙向訊息收發。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">AgentCore</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 1 | broken: 0</div>
-                <div class="card-date">更新: 120 天前</div>
-                <div class="card-goal">桌面常駐陪伴秘書產品的「大腦」— 能自主學習改進的 agent 引擎。</div>
             </div>
         </div>
         <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
@@ -109,30 +153,8 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 131 天前</div>
+                <div class="card-date">更新: 132 天前</div>
                 <div class="card-goal">作為 AgentPulse 告警與 AgentComm 人工指令之間的派工中樞，黃燈自動修復、紅燈等人工授權。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">AgentPulse</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 103 天前</div>
-                <div class="card-goal">kimi_workspace 的自我監控系統，定期偵測 agent 健康狀態、追蹤優化分數、執行排程任務並發送告警。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">AgentToolkit</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 3 | broken: 0</div>
-                <div class="card-date">更新: 120 天前</div>
-                <div class="card-goal">提供 agent 獨立運作的必備技能包：自我描述、workspace 初始化、技能同步。</div>
             </div>
         </div>
         <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
@@ -142,41 +164,8 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 123 天前</div>
+                <div class="card-date">更新: 124 天前</div>
                 <div class="card-goal">讓 Claude Code 的授權操作可透過 Telegram 遠端審核，不需人在電腦前。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">AvatarController</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 2 | broken: 0</div>
-                <div class="card-date">更新: 120 天前</div>
-                <div class="card-goal">Avatar 動畫系統的決策層，將 AgentComm/AgentPulse 事件轉換為 Rive 每幀參數輸出。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">AvatarPlan</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 0 | broken: 1</div>
-                <div class="card-date">更新: 114 天前</div>
-                <div class="card-goal">打造桌面常駐的養成型陪伴秘書產品。</div>
-            </div>
-        </div>
-        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
-            <div class="card-header">
-                <span class="card-icon">🟢</span>
-                <span class="card-title">BopomofoApp</span>
-            </div>
-            <div class="card-body">
-                <div class="card-stat">gaps: 0 | pending: 7 | broken: 0</div>
-                <div class="card-date">更新: 18 天前</div>
-                <div class="card-goal"></div>
             </div>
         </div>
         <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
@@ -186,7 +175,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 132 天前</div>
+                <div class="card-date">更新: 133 天前</div>
                 <div class="card-goal">將多種來源內容（文字、URL、影片）自動轉換為結構化 Markdown 筆記 + Markmap 心智圖。</div>
             </div>
         </div>
@@ -197,7 +186,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 2 | broken: 0</div>
-                <div class="card-date">更新: 120 天前</div>
+                <div class="card-date">更新: 121 天前</div>
                 <div class="card-goal">透過社群內容建立「養成型陪伴秘書」品牌存在感，同時收集痛點回饋作為產品設計依據。</div>
             </div>
         </div>
@@ -208,7 +197,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 110 天前</div>
+                <div class="card-date">更新: 111 天前</div>
                 <div class="card-goal"></div>
             </div>
         </div>
@@ -219,7 +208,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 120 天前</div>
+                <div class="card-date">更新: 121 天前</div>
                 <div class="card-goal">晨間自主改進系統。每天 08:00 讀反省日記萃取改進洞察、掃描 workspace 狀態、自動處理已知安全問題、發 Telegram 報告。核心迴圈：**反省</div>
             </div>
         </div>
@@ -230,7 +219,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 121 天前</div>
+                <div class="card-date">更新: 122 天前</div>
                 <div class="card-goal">Kimi 自主工作系統 — Katy 不在時，自動掃描 Notion 看板並按優先級連續執行任務。</div>
             </div>
         </div>
@@ -252,7 +241,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 121 天前</div>
+                <div class="card-date">更新: 122 天前</div>
                 <div class="card-goal">kimi_workspace 的知識中樞，將研究素材系統化整理為可複用的知識庫。</div>
             </div>
         </div>
@@ -263,8 +252,19 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 114 天前</div>
+                <div class="card-date">更新: 115 天前</div>
                 <div class="card-goal">Python .riv 檔案 binary writer，程式化產出可被官方 Rive runtime 載入的動畫檔案。</div>
+            </div>
+        </div>
+        <div class="card" style="border-left: 4px solid #27ae60; background: #e8f8e8">
+            <div class="card-header">
+                <span class="card-icon">🟢</span>
+                <span class="card-title">SessionHandoff</span>
+            </div>
+            <div class="card-body">
+                <div class="card-stat">gaps: 0 | pending: 0 | broken: 0</div>
+                <div class="card-date">更新: 116 天前</div>
+                <div class="card-goal">跨 session 工作進度管理系統，確保 session 間的上下文不丟失、交班順暢。</div>
             </div>
         </div>
 </div>
@@ -273,24 +273,61 @@
 <div class="section">
 
         <details class="gap-item">
-            <summary>🟡 <strong>[Autoresearch]</strong> skill-production-monitoring.md 描述了「Skill 生產監控」——自動記錄每次 skill 執行狀況、偵測品質下降並觸發 Auto-Fix。但此功能未排入 checklist。</summary>
+            <summary>🔴 <strong>[AgentCore]</strong> self-learning.md 規劃了 user_model 短路徑與 MorningBrief 長路徑的學習機制，但 checklist 未包含對應實作項目（僅「Handoff 萃取品質調優」一項），user_model 記憶系統的持久化層、查詢 API、memory 結構定義缺口</summary>
             <div class="gap-detail">
-                <p><strong>來源：</strong>plans/skill-production-monitoring.md</p>
-                <p><strong>建議：</strong>S01-skill-monitoring: 實作 skill 執行記錄層（capture execution metadata）；S02-degradation-detection: 偵測品質下降閾值；S03-auto-remediation: 觸發自動修復邏輯</p>
+                <p><strong>來源：</strong>self-learning.md + goals.md（能自主學習改進）</p>
+                <p><strong>建議：</strong>[todo] user_model schema 設計與 memory/ 持久化實作
+[todo] user_model query API（供 prompt 查詢用戶偏好）
+[todo] MorningBrief integration：daily reflection 轉出學習記憶至 user_model</p>
             </div>
         </details>
         <details class="gap-item">
-            <summary>🟡 <strong>[SessionHandoff]</strong> auto-init-before-build.md 描述了「建專案前自動 init」機制——開始新專案時自動建立 CLAUDE.md、plans/、claude-status.json。但此功能未排入 checklist（checklist 已全 done）。</summary>
+            <summary>🟡 <strong>[AgentPulse]</strong> tranquil-roaming-planet.md 提到架構 C（條件式觸發 Autoresearch）作為下一階段升級方向，但未納入 checklist；freshness_rules.md 規則集已定義但實作未追蹤</summary>
             <div class="gap-detail">
-                <p><strong>來源：</strong>plans/auto-init-before-build.md</p>
-                <p><strong>建議：</strong>AI01-detect-new-project: 在開始建新專案前自動偵測 → 觸發 init；AI02-auto-scaffold: 產出目錄結構和必備檔案</p>
+                <p><strong>來源：</strong>tranquil-roaming-planet.md（版本紀錄提及架構 C）</p>
+                <p><strong>建議：</strong>[todo] AgentPulse → Autoresearch trigger 介面設計
+[todo] 實作 trigger 機制：audit 異常 → 自動觸發 optimize.py</p>
             </div>
         </details>
         <details class="gap-item">
-            <summary>🟡 <strong>[SessionHandoff]</strong> stats-dashboard.md 描述了「跨專案統計儀表板」STATS 指令——呈現各專案 session 活躍度、進度完成度、資源消耗的統一視角。但此功能未排入 checklist。</summary>
+            <summary>🟡 <strong>[Autoresearch]</strong> skill-production-monitoring.md 計畫了用真實使用替代 LLM judge 模擬測試，但 checklist 無對應實作項目（僅列觀察與驗證），skill usage logger + quality degradation detector + auto-fix trigger 三層機制未排期</summary>
             <div class="gap-detail">
-                <p><strong>來源：</strong>plans/stats-dashboard.md</p>
-                <p><strong>建議：</strong>SD01-aggregate-metrics: 掃描所有專案 claude-status.json + claude-progress.md，蒐集 session 計數、完成率、token 成本；SD02-render-dashboard: 產出 Markdown 表格或終端UI</p>
+                <p><strong>來源：</strong>skill-production-monitoring.md</p>
+                <p><strong>建議：</strong>[todo] skill usage logger 實作（每次 skill 呼叫記錄執行結果）
+[todo] quality degradation detector（品質下降自動告警）
+[todo] Autoresearch → skill 修復反饋迴圈設計</p>
+            </div>
+        </details>
+        <details class="gap-item">
+            <summary>🟢 <strong>[AvatarController]</strong> checklist [todo] PriorityMixer.ts 實作未在最近完成中出現，狀態追蹤缺失；[done] EmotionMapper 但最近完成記錄日期為 2026-04-12，而 checklist 仍標 [todo]，追蹤不同步</summary>
+            <div class="gap-detail">
+                <p><strong>來源：</strong>checklist vs 最近完成記錄衝突</p>
+                <p><strong>建議：</strong>確認 EmotionMapper 實作狀態並更新 checklist 為 [done]；明確標示 PriorityMixer 實作時程或當前狀態</p>
+            </div>
+        </details>
+        <details class="gap-item">
+            <summary>🔴 <strong>[AvatarPlan]</strong> Broken issue：Claude CLI 從 cwd=/tmp 執行導致檔案位置錯誤、open 命令在 subprocess 失效，阻礙 ChatUI 流暢體驗測試（成功標準），但無修復計畫或 checklist 追蹤項目</summary>
+            <div class="gap-detail">
+                <p><strong>來源：</strong>Broken section</p>
+                <p><strong>建議：</strong>[todo] 修復 Claude CLI cwd：改用相對路徑或環境變數指定輸出目錄
+[todo] 修復 subprocess open 命令（改用適當的桌面通知或檔案操作）
+[todo] E2E 測試驗證：ChatUI 流暢體驗（streaming + 表情連動 + 歷史管理）</p>
+            </div>
+        </details>
+        <details class="gap-item">
+            <summary>🟡 <strong>[BopomofoApp]</strong> checklist [todo] 補齊缺的 12 個注音筆順資料（ㄊㄋㄌㄍㄎㄏㄚㄛㄜㄝㄞㄟ）為 Phase 0 de-risk 關鍵阻塞路徑，但無具體實作方案或資料源選擇確認</summary>
+            <div class="gap-detail">
+                <p><strong>來源：</strong>checklist [todo] + Step 0-2 de-risk</p>
+                <p><strong>建議：</strong>[todo] 確認筆順資料源（youyin vs g0v zh-stroke-data vs 自製 bopomofo_stroke_author.html）
+[todo] 補齊 12 個筆順 SVG / JSON
+[todo] P002b：12 個筆順資料載入 HanziWriter 驗證</p>
+            </div>
+        </details>
+        <details class="gap-item">
+            <summary>🟢 <strong>[AgentToolkit]</strong> checklist [todo] 設計 agent-init script，但最近完成已記錄「T003a+T004a+T005a: agent-init + skill-sync script 實作與整合」，追蹤狀態不同步</summary>
+            <div class="gap-detail">
+                <p><strong>來源：</strong>checklist vs 最近完成記錄</p>
+                <p><strong>建議：</strong>確認 agent-init 實作完成度，更新 checklist [done] 或標示仍需完成的子任務</p>
             </div>
         </details>
 </div>
@@ -309,20 +346,26 @@
 <div id="graph-container"></div>
 <div id="graph-tooltip" class="tooltip" style="display:none"></div>
 <div style="margin-top:15px; font-size:0.85em;"><h3 style="color:#e67e22; margin:10px 0 5px;">⏳ 阻塞</h3><details class="gap-item" style="border-left:3px solid #e67e22">
-                <summary><strong>BopomofoApp — 補齊缺的 12 個注音筆順資料（todo #1）</strong> → 等待 <strong>BopomofoApp — 確認 g0v zh-stroke-data 授權條款（todo #2）</strong></summary>
-                <div class="gap-detail">todo #1 的實作方案依賴 g0v 授權確認。若授權不可用，需改用其他筆順資料源（如 youyin 或自製）。</div>
+                <summary><strong>BopomofoApp「P002b：辨識準度驗證（20~30 張家裡實拍照）」</strong> → 等待 <strong>補齊缺的 12 個注音筆順資料（ㄊㄋㄌㄍㄎㄏㄚㄛㄜㄝㄞㄟ）+ 確認資料來源授權</strong></summary>
+                <div class="gap-detail">Phase 0 de-risk 要求先驗證筆順資料可用性與 HanziWriter 相容性，才能進行辨識準度測試。目前卡在資料來源選擇與補齊方案</div>
             </details><details class="gap-item" style="border-left:3px solid #e67e22">
-                <summary><strong>AvatarPlan — 與 AgentCore 串接完整（goals 要求）</strong> → 等待 <strong>AgentCore — Handoff 萃取品質調優（todo）</strong></summary>
-                <div class="gap-detail">AvatarPlan 最近完成中提到 a5 Tauri 桌面封裝已完成，但 AgentCore 的 Chat Handoff 品質調優仍待推進。完整串接可能需要等待 Handoff 穩定。</div>
+                <summary><strong>AgentPulse「架構 C 條件式觸發 Autoresearch」</strong> → 等待 <strong>Autoresearch「skill-production-monitoring 系統」+ trigger/webhook API 完成</strong></summary>
+                <div class="gap-detail">AgentPulse 需要 Autoresearch 提供穩定的異常告警與觸發機制，目前 skill-production-monitoring 仍在規劃階段未實作</div>
             </details><details class="gap-item" style="border-left:3px solid #e67e22">
-                <summary><strong>SessionHandoff — auto-init-before-build 實作</strong> → 等待 <strong>AgentToolkit — agent-init script 設計（todo #2）</strong></summary>
-                <div class="gap-detail">auto-init-before-build 的執行層依賴 AgentToolkit 的 agent-init 實作完成。當前 AgentToolkit 的 agent-init 在 todo 中。</div>
+                <summary><strong>AvatarPlan「ChatUI 流暢體驗驗證」</strong> → 等待 <strong>修復 Claude CLI cwd=/tmp 問題（Broken issue）+ subprocess open 命令失效</strong></summary>
+                <div class="gap-detail">AvatarPlan 桌面 UI 測試需要正常的檔案輸出與應用啟動流程，目前 Broken issue 阻礙完整端到端驗證</div>
             </details><h3 style="color:#3498db; margin:10px 0 5px;">🔗 依賴</h3><details class="gap-item" style="border-left:3px solid #3498db">
-                <summary><strong>Autoresearch</strong> → <strong>SessionHandoff, ContentDigest, RiveGen 等所有 skills</strong></summary>
-                <div class="gap-detail">skill-production-monitoring 需要修改所有 skill 執行路徑以記錄元數據（執行時間、token 成本、失敗率），並在 Autoresearch 的監控層統計。需與各 skill 實作協調埋點位置。</div>
+                <summary><strong>AgentPulse</strong> → <strong>Autoresearch</strong></summary>
+                <div class="gap-detail">AgentPulse 架構 C 計畫條件式觸發 Autoresearch（audit 異常 → 自動優化），需要 Autoresearch 完成 skill-production-monitoring 系統並暴露 trigger/webhook API</div>
             </details><details class="gap-item" style="border-left:3px solid #3498db">
-                <summary><strong>SessionHandoff</strong> → <strong>AgentToolkit</strong></summary>
-                <div class="gap-detail">auto-init-before-build 需要呼叫 AgentToolkit 的 agent-init 實作。當前 AgentToolkit 的 agent-init 仍在 todo 中（checklist #2），會阻塞 SessionHandoff 的 auto-init 實作。</div>
+                <summary><strong>AvatarPlan（Claude CLI 位置問題修復）</strong> → <strong>AgentCore</strong></summary>
+                <div class="gap-detail">AvatarPlan 的 Broken issue 涉及 Claude CLI cwd 管理，若 Chat session 依賴特定檔案路徑或記憶存儲位置，需要 AgentCore 配合調整預設 cwd 或路徑規則</div>
+            </details><details class="gap-item" style="border-left:3px solid #3498db">
+                <summary><strong>AgentCore（user_model 短路徑實作）</strong> → <strong>MorningBrief</strong></summary>
+                <div class="gap-detail">AgentCore self-learning.md 規劃 user_model 儲存與查詢，需要 MorningBrief 的 detector 掃描 memory/user_model 並在 daily reflection 中引入用戶偏好更新機制</div>
+            </details><details class="gap-item" style="border-left:3px solid #3498db">
+                <summary><strong>BopomofoApp（辨識準度驗證）</strong> → <strong>ContentDigest / CV tools</strong></summary>
+                <div class="gap-detail">BopomofoApp P002b 需要驗證限定 10 樣詞庫的辨識準度，若使用 ContentDigest 或自製 CV pipeline 作為辨識後端，需要確認工具可用性</div>
             </details></div>
 </div>
 
@@ -360,17 +403,17 @@
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#fef3e2; border-left:3px solid #f39c12; border-radius:4px; font-size:0.9em">
                 <span>🟡</span>
                 <strong style="min-width:200px">Autoresearch 迴圈</strong>
-                <span style="color:#555">state.json 12 天未更新</span>
+                <span style="color:#555">state.json 13 天未更新</span>
             </div>
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#e8f8e8; border-left:3px solid #27ae60; border-radius:4px; font-size:0.9em">
                 <span>✅</span>
                 <strong style="min-width:200px">AgentPulse heartbeat</strong>
-                <span style="color:#555">pulse.json 1 分鐘前更新</span>
+                <span style="color:#555">pulse.json 0 分鐘前更新</span>
             </div>
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#fef3e2; border-left:3px solid #f39c12; border-radius:4px; font-size:0.9em">
                 <span>🟡</span>
                 <strong style="min-width:200px">AgentComm listener</strong>
-                <span style="color:#555">claude-status.json 114.0 天前更新</span>
+                <span style="color:#555">claude-status.json 115.0 天前更新</span>
             </div>
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#e8f8e8; border-left:3px solid #27ae60; border-radius:4px; font-size:0.9em">
                 <span>✅</span>
@@ -385,17 +428,17 @@
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#fef3e2; border-left:3px solid #f39c12; border-radius:4px; font-size:0.9em">
                 <span>🟡</span>
                 <strong style="min-width:200px">知識庫新鮮度</strong>
-                <span style="color:#555">index.md 67 天前更新（>7 天未整理 inbox？）</span>
+                <span style="color:#555">index.md 68 天前更新（>7 天未整理 inbox？）</span>
             </div>
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#e8f8e8; border-left:3px solid #27ae60; border-radius:4px; font-size:0.9em">
                 <span>✅</span>
                 <strong style="min-width:200px">Audit 分析品質</strong>
-                <span style="color:#555">最近報告 1 gap / 20 專案</span>
+                <span style="color:#555">最近報告 3 gap / 20 專案</span>
             </div>
             <div style="display:flex; align-items:center; gap:10px; padding:8px 12px; margin:4px 0; background:#fef3e2; border-left:3px solid #f39c12; border-radius:4px; font-size:0.9em">
                 <span>🟡</span>
                 <strong style="min-width:200px">MorningBrief registry</strong>
-                <span style="color:#555">registry.json 122 天前更新（>7 天沒在學習）</span>
+                <span style="color:#555">registry.json 123 天前更新（>7 天沒在學習）</span>
             </div>
         <div style="margin-top:16px">
             <h3 style="font-size:0.95em; margin-bottom:8px">趨勢</h3>
@@ -408,7 +451,7 @@
                         <th style="text-align:left; padding:6px">日期</th>
                         <th style="text-align:left; padding:6px">問題管線</th>
                     </tr></thead>
-                    <tbody><tr><td style="white-space:nowrap;font-weight:600">2026-08-11</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 114.0 天前更新<br>🟡 知識庫新鮮度：index.md 67 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 122 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-10</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 113.0 天前更新<br>🟡 知識庫新鮮度：index.md 66 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 121 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-09</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 112.0 天前更新<br>🟡 知識庫新鮮度：index.md 65 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 120 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-08</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 111.0 天前更新<br>🟡 知識庫新鮮度：index.md 64 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 119 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-07</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 8 天未更新<br>🟡 AgentComm listener：claude-status.json 110.0 天前更新<br>🟡 知識庫新鮮度：index.md 63 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 118 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-06</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 7 天未更新<br>🟡 AgentComm listener：claude-status.json 109.0 天前更新<br>🟡 知識庫新鮮度：index.md 62 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 117 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-05</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 6 天未更新<br>🟡 AgentComm listener：claude-status.json 108.0 天前更新<br>🟡 知識庫新鮮度：index.md 61 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 116 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-04</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 5 天未更新<br>🟡 AgentComm listener：claude-status.json 107.0 天前更新<br>🟡 知識庫新鮮度：index.md 60 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 115 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-03</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 4 天未更新<br>🟡 AgentComm listener：claude-status.json 106.0 天前更新<br>🟡 知識庫新鮮度：index.md 59 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 114 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-02</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 3 天未更新<br>🟡 AgentComm listener：claude-status.json 105.0 天前更新<br>🟡 知識庫新鮮度：index.md 58 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 113 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-01</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 104.0 天前更新<br>🟡 知識庫新鮮度：index.md 57 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 112 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-31</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 103.0 天前更新<br>🟡 知識庫新鮮度：index.md 56 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 111 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-30</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 102.0 天前更新<br>🟡 知識庫新鮮度：index.md 55 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 110 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-29</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 14 天未更新<br>🟡 AgentComm listener：claude-status.json 101.0 天前更新<br>🟡 知識庫新鮮度：index.md 54 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 109 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-28</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 13 天未更新<br>🟡 AgentComm listener：claude-status.json 100.0 天前更新<br>🟡 知識庫新鮮度：index.md 53 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 108 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-27</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 99.0 天前更新<br>🟡 知識庫新鮮度：index.md 52 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 107 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-26</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 98.0 天前更新<br>🟡 知識庫新鮮度：index.md 51 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 106 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-25</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 97.0 天前更新<br>🟡 知識庫新鮮度：index.md 50 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 105 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-24</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 96.0 天前更新<br>🟡 知識庫新鮮度：index.md 49 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 104 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-15</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 87.0 天前更新<br>🟡 知識庫新鮮度：index.md 40 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 95 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-14</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 14 天未更新<br>🟡 AgentComm listener：claude-status.json 86.0 天前更新<br>🟡 知識庫新鮮度：index.md 39 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 94 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-13</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 13 天未更新<br>🟡 AgentComm listener：claude-status.json 85.0 天前更新<br>🟡 知識庫新鮮度：index.md 38 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 93 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-12</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 84.0 天前更新<br>🟡 知識庫新鮮度：index.md 37 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 92 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-11</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 83.0 天前更新<br>🟡 知識庫新鮮度：index.md 36 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 91 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-10</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 82.0 天前更新<br>🟡 知識庫新鮮度：index.md 35 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 90 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-09</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 81.0 天前更新<br>🟡 知識庫新鮮度：index.md 34 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 89 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-08</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 8 天未更新<br>🟡 AgentComm listener：claude-status.json 80.0 天前更新<br>🟡 知識庫新鮮度：index.md 33 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 88 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-07</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 7 天未更新<br>🟡 AgentComm listener：claude-status.json 79.0 天前更新<br>🟡 知識庫新鮮度：index.md 32 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 87 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-06</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 6 天未更新<br>🟡 AgentComm listener：claude-status.json 78.0 天前更新<br>🟡 知識庫新鮮度：index.md 31 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 86 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-04</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 4 天未更新<br>🟡 AgentComm listener：claude-status.json 76.0 天前更新<br>🟡 知識庫新鮮度：index.md 29 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 84 天前更新（>7 天沒在學習）<br></td></tr></tbody>
+                    <tbody><tr><td style="white-space:nowrap;font-weight:600">2026-08-12</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 13 天未更新<br>🟡 AgentComm listener：claude-status.json 115.0 天前更新<br>🟡 知識庫新鮮度：index.md 68 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 123 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-11</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 114.0 天前更新<br>🟡 知識庫新鮮度：index.md 67 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 122 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-10</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 113.0 天前更新<br>🟡 知識庫新鮮度：index.md 66 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 121 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-09</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 112.0 天前更新<br>🟡 知識庫新鮮度：index.md 65 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 120 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-08</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 111.0 天前更新<br>🟡 知識庫新鮮度：index.md 64 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 119 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-07</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 8 天未更新<br>🟡 AgentComm listener：claude-status.json 110.0 天前更新<br>🟡 知識庫新鮮度：index.md 63 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 118 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-06</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 7 天未更新<br>🟡 AgentComm listener：claude-status.json 109.0 天前更新<br>🟡 知識庫新鮮度：index.md 62 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 117 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-05</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 6 天未更新<br>🟡 AgentComm listener：claude-status.json 108.0 天前更新<br>🟡 知識庫新鮮度：index.md 61 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 116 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-04</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 5 天未更新<br>🟡 AgentComm listener：claude-status.json 107.0 天前更新<br>🟡 知識庫新鮮度：index.md 60 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 115 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-03</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 4 天未更新<br>🟡 AgentComm listener：claude-status.json 106.0 天前更新<br>🟡 知識庫新鮮度：index.md 59 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 114 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-02</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 3 天未更新<br>🟡 AgentComm listener：claude-status.json 105.0 天前更新<br>🟡 知識庫新鮮度：index.md 58 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 113 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-08-01</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 104.0 天前更新<br>🟡 知識庫新鮮度：index.md 57 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 112 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-31</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 103.0 天前更新<br>🟡 知識庫新鮮度：index.md 56 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 111 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-30</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 102.0 天前更新<br>🟡 知識庫新鮮度：index.md 55 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 110 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-29</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 14 天未更新<br>🟡 AgentComm listener：claude-status.json 101.0 天前更新<br>🟡 知識庫新鮮度：index.md 54 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 109 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-28</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 13 天未更新<br>🟡 AgentComm listener：claude-status.json 100.0 天前更新<br>🟡 知識庫新鮮度：index.md 53 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 108 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-27</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 99.0 天前更新<br>🟡 知識庫新鮮度：index.md 52 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 107 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-26</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 98.0 天前更新<br>🟡 知識庫新鮮度：index.md 51 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 106 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-25</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 97.0 天前更新<br>🟡 知識庫新鮮度：index.md 50 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 105 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-24</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 96.0 天前更新<br>🟡 知識庫新鮮度：index.md 49 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 104 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-15</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 AgentComm listener：claude-status.json 87.0 天前更新<br>🟡 知識庫新鮮度：index.md 40 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 95 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-14</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 14 天未更新<br>🟡 AgentComm listener：claude-status.json 86.0 天前更新<br>🟡 知識庫新鮮度：index.md 39 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 94 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-13</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 13 天未更新<br>🟡 AgentComm listener：claude-status.json 85.0 天前更新<br>🟡 知識庫新鮮度：index.md 38 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 93 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-12</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 12 天未更新<br>🟡 AgentComm listener：claude-status.json 84.0 天前更新<br>🟡 知識庫新鮮度：index.md 37 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 92 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-11</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 11 天未更新<br>🟡 AgentComm listener：claude-status.json 83.0 天前更新<br>🟡 知識庫新鮮度：index.md 36 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 91 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-10</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 10 天未更新<br>🟡 AgentComm listener：claude-status.json 82.0 天前更新<br>🟡 知識庫新鮮度：index.md 35 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 90 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-09</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 9 天未更新<br>🟡 AgentComm listener：claude-status.json 81.0 天前更新<br>🟡 知識庫新鮮度：index.md 34 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 89 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-08</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 8 天未更新<br>🟡 AgentComm listener：claude-status.json 80.0 天前更新<br>🟡 知識庫新鮮度：index.md 33 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 88 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-07</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 7 天未更新<br>🟡 AgentComm listener：claude-status.json 79.0 天前更新<br>🟡 知識庫新鮮度：index.md 32 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 87 天前更新（>7 天沒在學習）<br></td></tr><tr><td style="white-space:nowrap;font-weight:600">2026-07-06</td><td>🟡 END → inbox session 檔：超過 3 天沒有 session 檔<br>🟡 session 檔品質（互動學習）：無近期 session 檔可檢查<br>🟡 Autoresearch 迴圈：state.json 6 天未更新<br>🟡 AgentComm listener：claude-status.json 78.0 天前更新<br>🟡 知識庫新鮮度：index.md 31 天前更新（>7 天未整理 inbox？）<br>🟡 MorningBrief registry：registry.json 86 天前更新（>7 天沒在學習）<br></td></tr></tbody>
                 </table>
             </div>
 </div>
@@ -463,7 +506,7 @@
 <script>
 // D3 Force Graph
 (function() {
-  const graphData = {"nodes": [{"id": "Autoresearch", "color": "#f39c12"}, {"id": "SessionHandoff", "color": "#f39c12"}, {"id": "ContentDigest", "color": "#95a5a6"}, {"id": "RiveGen", "color": "#95a5a6"}, {"id": "AgentToolkit", "color": "#95a5a6"}, {"id": "BopomofoApp", "color": "#95a5a6"}, {"id": "AgentCore", "color": "#95a5a6"}, {"id": "AvatarPlan", "color": "#95a5a6"}, {"id": "AgentPulse", "color": "#95a5a6"}, {"id": "AgentComm", "color": "#95a5a6"}, {"id": "AgentDispatcher", "color": "#95a5a6"}, {"id": "AgentChat", "color": "#95a5a6"}, {"id": "ResearchHub", "color": "#95a5a6"}, {"id": "AvatarController", "color": "#95a5a6"}, {"id": "MorningBrief", "color": "#95a5a6"}, {"id": "ContentMarketing", "color": "#95a5a6"}, {"id": "NotionTaskRunner", "color": "#95a5a6"}, {"id": "ApprovalBridge", "color": "#95a5a6"}], "links": [{"source": "Autoresearch", "target": "SessionHandoff", "type": "dependency", "label": "skill-production-monitoring 需要修改所有 skill 執行路徑以記錄元數"}, {"source": "Autoresearch", "target": "ContentDigest", "type": "dependency", "label": "skill-production-monitoring 需要修改所有 skill 執行路徑以記錄元數"}, {"source": "Autoresearch", "target": "RiveGen", "type": "dependency", "label": "skill-production-monitoring 需要修改所有 skill 執行路徑以記錄元數"}, {"source": "SessionHandoff", "target": "AgentToolkit", "type": "dependency", "label": "auto-init-before-build 需要呼叫 AgentToolkit 的 agent-i"}, {"source": "AvatarPlan", "target": "AgentCore", "type": "blocking", "label": "AvatarPlan 最近完成中提到 a5 Tauri 桌面封裝已完成，但 AgentCore 的 "}, {"source": "SessionHandoff", "target": "AgentToolkit", "type": "blocking", "label": "auto-init-before-build 的執行層依賴 AgentToolkit 的 agent"}, {"source": "AgentPulse", "target": "AgentComm", "type": "comm", "label": "告警 → Telegram"}, {"source": "AgentPulse", "target": "AgentDispatcher", "type": "comm", "label": "寫入 queue 告警"}, {"source": "AgentDispatcher", "target": "AgentComm", "type": "comm", "label": "修復結果 → Telegram"}, {"source": "AgentDispatcher", "target": "AgentChat", "type": "comm", "label": "free-form 轉發"}, {"source": "AgentChat", "target": "AgentComm", "type": "comm", "label": "回覆 → Telegram"}, {"source": "AgentChat", "target": "ResearchHub", "type": "data", "label": "唯讀知識庫"}, {"source": "AgentCore", "target": "AgentDispatcher", "type": "comm", "label": "任務派發"}, {"source": "AvatarPlan", "target": "AgentCore", "type": "frontend", "label": "WebSocket → CLI engine"}, {"source": "AvatarPlan", "target": "RiveGen", "type": "data", "label": "消費 .riv 動畫檔"}, {"source": "AvatarController", "target": "AvatarPlan", "type": "frontend", "label": "驅動 Avatar 參數"}, {"source": "MorningBrief", "target": "AgentComm", "type": "comm", "label": "報告 → Telegram"}, {"source": "MorningBrief", "target": "ResearchHub", "type": "data", "label": "偵測 inbox 積壓"}, {"source": "MorningBrief", "target": "Autoresearch", "type": "data", "label": "讀 audit 健康狀態"}, {"source": "ContentMarketing", "target": "AgentComm", "type": "comm", "label": "貼文預覽 → Telegram"}, {"source": "ContentMarketing", "target": "ResearchHub", "type": "data", "label": "挑選內容主題"}, {"source": "ContentMarketing", "target": "AgentPulse", "type": "schedule", "label": "daily_poster 排程"}, {"source": "MorningBrief", "target": "AgentPulse", "type": "schedule", "label": "每日 08:00 觸發"}, {"source": "Autoresearch", "target": "AgentPulse", "type": "schedule", "label": "daily audit + weekly review"}, {"source": "Autoresearch", "target": "AgentComm", "type": "comm", "label": "audit 報告 → Telegram"}, {"source": "NotionTaskRunner", "target": "AgentComm", "type": "comm", "label": "進度回報 → Telegram"}, {"source": "ApprovalBridge", "target": "AgentComm", "type": "comm", "label": "審核通知（獨立 bot）"}, {"source": "SessionHandoff", "target": "ResearchHub", "type": "data", "label": "END → inbox 匯出"}]};
+  const graphData = {"nodes": [{"id": "AgentPulse", "color": "#f39c12"}, {"id": "Autoresearch", "color": "#f39c12"}, {"id": "AvatarPlan", "color": "#e74c3c"}, {"id": "AgentCore", "color": "#e74c3c"}, {"id": "MorningBrief", "color": "#95a5a6"}, {"id": "BopomofoApp", "color": "#f39c12"}, {"id": "ContentDigest", "color": "#95a5a6"}, {"id": "補齊缺的 12 個注音筆順資料（ㄊㄋㄌㄍㄎㄏㄚㄛㄜㄝㄞㄟ）+ 確認資料來源授權", "color": "#95a5a6"}, {"id": "修復 Claude CLI cwd=/tmp 問題（Broken issue）+ subprocess open 命令失效", "color": "#95a5a6"}, {"id": "AgentComm", "color": "#95a5a6"}, {"id": "AgentDispatcher", "color": "#95a5a6"}, {"id": "AgentChat", "color": "#95a5a6"}, {"id": "ResearchHub", "color": "#95a5a6"}, {"id": "RiveGen", "color": "#95a5a6"}, {"id": "AvatarController", "color": "#27ae60"}, {"id": "ContentMarketing", "color": "#95a5a6"}, {"id": "NotionTaskRunner", "color": "#95a5a6"}, {"id": "ApprovalBridge", "color": "#95a5a6"}, {"id": "SessionHandoff", "color": "#95a5a6"}], "links": [{"source": "AgentPulse", "target": "Autoresearch", "type": "dependency", "label": "AgentPulse 架構 C 計畫條件式觸發 Autoresearch（audit 異常 → 自動"}, {"source": "AvatarPlan", "target": "AgentCore", "type": "dependency", "label": "AvatarPlan 的 Broken issue 涉及 Claude CLI cwd 管理，若 C"}, {"source": "AgentCore", "target": "MorningBrief", "type": "dependency", "label": "AgentCore self-learning.md 規劃 user_model 儲存與查詢，需要 "}, {"source": "BopomofoApp", "target": "ContentDigest", "type": "dependency", "label": "BopomofoApp P002b 需要驗證限定 10 樣詞庫的辨識準度，若使用 ContentDi"}, {"source": "BopomofoApp", "target": "補齊缺的 12 個注音筆順資料（ㄊㄋㄌㄍㄎㄏㄚㄛㄜㄝㄞㄟ）+ 確認資料來源授權", "type": "blocking", "label": "Phase 0 de-risk 要求先驗證筆順資料可用性與 HanziWriter 相容性，才能進行"}, {"source": "AgentPulse", "target": "Autoresearch", "type": "blocking", "label": "AgentPulse 需要 Autoresearch 提供穩定的異常告警與觸發機制，目前 skill"}, {"source": "AvatarPlan", "target": "修復 Claude CLI cwd=/tmp 問題（Broken issue）+ subprocess open 命令失效", "type": "blocking", "label": "AvatarPlan 桌面 UI 測試需要正常的檔案輸出與應用啟動流程，目前 Broken issu"}, {"source": "AgentPulse", "target": "AgentComm", "type": "comm", "label": "告警 → Telegram"}, {"source": "AgentPulse", "target": "AgentDispatcher", "type": "comm", "label": "寫入 queue 告警"}, {"source": "AgentDispatcher", "target": "AgentComm", "type": "comm", "label": "修復結果 → Telegram"}, {"source": "AgentDispatcher", "target": "AgentChat", "type": "comm", "label": "free-form 轉發"}, {"source": "AgentChat", "target": "AgentComm", "type": "comm", "label": "回覆 → Telegram"}, {"source": "AgentChat", "target": "ResearchHub", "type": "data", "label": "唯讀知識庫"}, {"source": "AgentCore", "target": "AgentDispatcher", "type": "comm", "label": "任務派發"}, {"source": "AvatarPlan", "target": "AgentCore", "type": "frontend", "label": "WebSocket → CLI engine"}, {"source": "AvatarPlan", "target": "RiveGen", "type": "data", "label": "消費 .riv 動畫檔"}, {"source": "AvatarController", "target": "AvatarPlan", "type": "frontend", "label": "驅動 Avatar 參數"}, {"source": "MorningBrief", "target": "AgentComm", "type": "comm", "label": "報告 → Telegram"}, {"source": "MorningBrief", "target": "ResearchHub", "type": "data", "label": "偵測 inbox 積壓"}, {"source": "MorningBrief", "target": "Autoresearch", "type": "data", "label": "讀 audit 健康狀態"}, {"source": "ContentMarketing", "target": "AgentComm", "type": "comm", "label": "貼文預覽 → Telegram"}, {"source": "ContentMarketing", "target": "ResearchHub", "type": "data", "label": "挑選內容主題"}, {"source": "ContentMarketing", "target": "AgentPulse", "type": "schedule", "label": "daily_poster 排程"}, {"source": "MorningBrief", "target": "AgentPulse", "type": "schedule", "label": "每日 08:00 觸發"}, {"source": "Autoresearch", "target": "AgentPulse", "type": "schedule", "label": "daily audit + weekly review"}, {"source": "Autoresearch", "target": "AgentComm", "type": "comm", "label": "audit 報告 → Telegram"}, {"source": "NotionTaskRunner", "target": "AgentComm", "type": "comm", "label": "進度回報 → Telegram"}, {"source": "ApprovalBridge", "target": "AgentComm", "type": "comm", "label": "審核通知（獨立 bot）"}, {"source": "SessionHandoff", "target": "ResearchHub", "type": "data", "label": "END → inbox 匯出"}]};
   if (graphData.nodes.length === 0) {
     document.getElementById('graph-container').innerHTML = '<p style="color:#999;text-align:center;padding:40px">✅ 無跨專案關係</p>';
   } else {
@@ -534,7 +577,7 @@
 })();
 
 // Pipeline Health Trend
-const phLabels = ["2026-07-04", "2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-24", "2026-07-25", "2026-07-26", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11"];
+const phLabels = ["2026-07-06", "2026-07-07", "2026-07-08", "2026-07-09", "2026-07-10", "2026-07-11", "2026-07-12", "2026-07-13", "2026-07-14", "2026-07-15", "2026-07-24", "2026-07-25", "2026-07-26", "2026-07-27", "2026-07-28", "2026-07-29", "2026-07-30", "2026-07-31", "2026-08-01", "2026-08-02", "2026-08-03", "2026-08-04", "2026-08-05", "2026-08-06", "2026-08-07", "2026-08-08", "2026-08-09", "2026-08-10", "2026-08-11", "2026-08-12"];
 if (phLabels.length > 0 && document.getElementById('pipelineChart')) {
   const phCtx = document.getElementById('pipelineChart').getContext('2d');
   new Chart(phCtx, {
@@ -542,8 +585,8 @@ if (phLabels.length > 0 && document.getElementById('pipelineChart')) {
     data: {
       labels: phLabels,
       datasets: [
-        { label: 'Healthy', data: [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 6, 6, 6, 6, 6, 6, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], backgroundColor: '#27ae60', stack: 'stack' },
-        { label: 'Stale', data: [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 6, 6, 6, 6, 6, 6, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], backgroundColor: '#f39c12', stack: 'stack' },
+        { label: 'Healthy', data: [6, 6, 6, 6, 6, 6, 6, 6, 6, 7, 6, 6, 6, 6, 6, 6, 7, 7, 7, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], backgroundColor: '#27ae60', stack: 'stack' },
+        { label: 'Stale', data: [6, 6, 6, 6, 6, 6, 6, 6, 6, 5, 6, 6, 6, 6, 6, 6, 5, 5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6], backgroundColor: '#f39c12', stack: 'stack' },
         { label: 'Broken', data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], backgroundColor: '#e74c3c', stack: 'stack' },
       ]
     },
@@ -562,11 +605,11 @@ const ctx = document.getElementById('accuracyChart').getContext('2d');
 new Chart(ctx, {
   type: 'line',
   data: {
-    labels: ["2026-07-28", "2026-07-28", "2026-07-29", "2026-07-29", "2026-07-30", "2026-07-30", "2026-07-31", "2026-07-31", "2026-08-01", "2026-08-01", "2026-08-02", "2026-08-02", "2026-08-03", "2026-08-03", "2026-08-04", "2026-08-04", "2026-08-05", "2026-08-05", "2026-08-06", "2026-08-06", "2026-08-07", "2026-08-07", "2026-08-08", "2026-08-08", "2026-08-09", "2026-08-09", "2026-08-10", "2026-08-10", "2026-08-11", "2026-08-11"],
+    labels: ["2026-07-29", "2026-07-29", "2026-07-30", "2026-07-30", "2026-07-31", "2026-07-31", "2026-08-01", "2026-08-01", "2026-08-02", "2026-08-02", "2026-08-03", "2026-08-03", "2026-08-04", "2026-08-04", "2026-08-05", "2026-08-05", "2026-08-06", "2026-08-06", "2026-08-07", "2026-08-07", "2026-08-08", "2026-08-08", "2026-08-09", "2026-08-09", "2026-08-10", "2026-08-10", "2026-08-11", "2026-08-11", "2026-08-12", "2026-08-12"],
     datasets: [
       {
         label: '命中率 %',
-        data: [0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        data: [0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
         borderColor: '#27ae60',
         backgroundColor: 'rgba(39,174,96,0.1)',
         fill: false,
@@ -574,7 +617,7 @@ new Chart(ctx, {
       },
       {
         label: '漏報率 %',
-        data: [0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        data: [0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
         borderColor: '#e74c3c',
         backgroundColor: 'rgba(231,76,60,0.1)',
         fill: false,
@@ -582,7 +625,7 @@ new Chart(ctx, {
       },
       {
         label: '整體有效率 %',
-        data: [0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
+        data: [0.0, 0.0, 0, 0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0, 0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0],
         borderColor: '#3498db',
         backgroundColor: 'rgba(52,152,219,0.1)',
         fill: true,
