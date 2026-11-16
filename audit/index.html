@@ -87,7 +87,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 1 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 228 天前</div>
+                <div class="card-date">更新: 229 天前</div>
                 <div class="card-goal">作為 AgentPulse 告警與 AgentComm 人工指令之間的派工中樞，黃燈自動修復、紅燈等人工授權。</div>
             </div>
         </div>
@@ -587,38 +587,23 @@
 <h2>7. Opus 週評</h2>
 <div class="section">
 
-        <p><strong>上次審查：</strong>2026-08-17</p>
+        <p><strong>上次審查：</strong>2026-11-16</p>
         <pre>{
   "goals_review": [
     {
-      "project": "AgentChat",
-      "status": "ok",
-      "suggestion": "Phase 1 完成，goals 與實際一致。無活躍開發但不構成偏離。"
+      "project": "Autoresearch",
+      "status": "drifted",
+      "suggestion": "核心目的是「自主 Eval 優化迴圈（分數升就 commit、降就 rollback）」，但近期工作重心都在 Project Auditor（Haiku 每日、Opus 每週、Dashboard），優化迴圈本身停擺。git 目前只有 1 個 commit，targets/ 只 staged 未 commit，eval/、optimizer/ 全是 untracked，commit/rollback 機制根本無法運作。建議 checklist 補上：(1) commit eval/ 基準與 targets/ baseline；(2) 對 session-handoff 等 skill 跑一輪完整的 optimize 迴圈並留 log；(3) 把 skill-production-monitoring.md 拆成可執行項目。Auditor 是輔助，不應取代主迴圈。"
     },
     {
-      "project": "AgentComm",
-      "status": "ok",
-      "suggestion": "穩定常駐，目標達成。"
+      "project": "SessionHandoff",
+      "status": "drifted",
+      "suggestion": "成功標準是「END 時自動匯出知識到 ResearchHub/inbox，零遺漏」，但 2026-04-18 把匯出移除了，實作與錨點直接衝突。建議在 checklist 新增「恢復 END 知識匯出，或改成等效機制（例如只匯出互動學習段落）」。如果 Katy 認為這條成功標準已經過時，只能由 Katy 改 goals，AI 不動。另外 auto-init-before-build 已寫進 kimi/CLAUDE.md 的 L2 規則，可能已經落地，需要確認後補記 done。"
     },
     {
-      "project": "AgentCore",
-      "status": "needs_update",
-      "suggestion": "「當前階段」準確，但 G5 自主學習改進有完整計畫（self-learning.md Phase 1-3）卻自 4 月至今（4 個月）零推進，checklist 僅剩 P6a。建議更新「當前階段」註明 self-learning 處於 blocked/deferred 狀態及原因，或將 Phase 1 拆入 checklist 排期。"
-    },
-    {
-      "project": "AgentDispatcher",
-      "status": "ok",
-      "suggestion": "穩定常駐，目標達成。"
-    },
-    {
-      "project": "AgentPulse",
-      "status": "ok",
-      "suggestion": "「當前階段」描述準確。每日學習轉兒童動畫製作屬於排程任務範疇，未偏離核心目的。checklist 為空但工作在 done 中有紀錄，屬維運型專案正常現象。"
-    },
-    {
-      "project": "AgentToolkit",
-      "status": "needs_update",
-      "suggestion": "「當前階段」寫『agent-init 與 skill-sync 待後續開發』，但 done 記錄明確顯示 T003a-T005a 已完成 + T006a 驗證通過。checklist 中 T003a/T004a/T005a 仍標 todo，與 done 記錄</pre>
+      "project": "RiveGen",
+      "status": "drifted",
+      "suggestion": "核心目的要求產出的 .riv 可被 rive-wasm 載入，但最近的方向轉到 Image 逆向分析、切圖、LayerSplitter，三層驗證中的 ri</pre>
 </div>
 
 <script>
