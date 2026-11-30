@@ -87,7 +87,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 1 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 242 天前</div>
+                <div class="card-date">更新: 243 天前</div>
                 <div class="card-goal">作為 AgentPulse 告警與 AgentComm 人工指令之間的派工中樞，黃燈自動修復、紅燈等人工授權。</div>
             </div>
         </div>
@@ -612,23 +612,18 @@
 <h2>7. Opus 週評</h2>
 <div class="section">
 
-        <p><strong>上次審查：</strong>2026-11-23</p>
+        <p><strong>上次審查：</strong>2026-11-30</p>
         <pre>{
   "goals_review": [
     {
       "project": "SessionHandoff",
       "status": "drifted",
-      "suggestion": "成功標準第 2 條「END 時自動匯出知識到 ResearchHub/inbox，零遺漏」是 locked 錨點，但 2026-04-18 已移除匯出（claude-status.json 第 82 行可確認）。這是刻意的決策與人類錨點衝突，AI 不能自行選邊。請 Katy 擇一：(a) 在 checklist 加一項，把 END 匯出改成輕量版（例如只匯出互動學習段落）；(b) 由 Katy 本人修改成功標準。另外，START 並行讀 / END Smart 合併、auto-init-before-build 已規劃半年未排入，建議合併成 1 個 checklist 項目，不要分散成 3 個 plan。"
+      "suggestion": "goals.md:10 still has the success standard 'END 時自動匯出知識到 ResearchHub/inbox，零遺漏', but Session #14 (2026-04-18) removed the ResearchHub session export, so the work now contradicts a locked anchor. To realign, add a checklist item to restore END export, routed through a lighter path such as only exporting the progress.md 互動學習 section, and avoid the old token cost. If Katy decides the export really is unwanted, she has to change the success standard herself; the AI must not edit it. '當前階段' also needs updating: it doesn't mention the S14 cross-repo skill unification, and the START 並行讀 / END Smart 合併 work it lists has no checklist item."
     },
     {
       "project": "AgentCore",
       "status": "drifted",
-      "suggestion": "核心目的的 G2（session 超長時自動 rotate）和 G4（persona / skill pack 可抽換）是產品化的關鍵，但 checklist 只剩 Handoff 萃取調優，自 2026-04-11 起沒有任何 session。建議在 checklist 新增 G4-a（把 identity / prompts 抽到 agent/ 目錄、改 config.yaml 就能切換 persona）與 G2-a（rotate 觸發條件與記憶萃取）。AvatarPlan 的 CLI cwd=/tmp broken 項發生在 AgentCore 的 CLI 呼叫層，也一併排入。"
-    },
-    {
-      "project": "AvatarPlan",
-      "status": "drifted",
-      "suggestion": "checklist 全部 done，但成功標準「角色與技能可抽換」「Chat UI streaming + 表情連動」都沒有驗證紀錄。broken 欄位仍寫「等 a5 完成後一起修」，a5 已於 202</pre>
+      "suggestion": "The core purpose requires every frontend to connect through a standard WebSocket API, but AvatarPlan's frontend uses a vite proxy to :8200 (REST). The checkli</pre>
 </div>
 
 <script>
