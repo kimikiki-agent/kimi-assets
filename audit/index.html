@@ -98,7 +98,7 @@
             </div>
             <div class="card-body">
                 <div class="card-stat">gaps: 1 | pending: 0 | broken: 0</div>
-                <div class="card-date">更新: 256 天前</div>
+                <div class="card-date">更新: 257 天前</div>
                 <div class="card-goal">作為 AgentPulse 告警與 AgentComm 人工指令之間的派工中樞，黃燈自動修復、紅燈等人工授權。</div>
             </div>
         </div>
@@ -678,18 +678,18 @@
 <h2>7. Opus 週評</h2>
 <div class="section">
 
-        <p><strong>上次審查：</strong>2026-11-30</p>
+        <p><strong>上次審查：</strong>2026-12-14</p>
         <pre>{
   "goals_review": [
     {
-      "project": "SessionHandoff",
+      "project": "Autoresearch",
       "status": "drifted",
-      "suggestion": "goals.md:10 still has the success standard 'END 時自動匯出知識到 ResearchHub/inbox，零遺漏', but Session #14 (2026-04-18) removed the ResearchHub session export, so the work now contradicts a locked anchor. To realign, add a checklist item to restore END export, routed through a lighter path such as only exporting the progress.md 互動學習 section, and avoid the old token cost. If Katy decides the export really is unwanted, she has to change the success standard herself; the AI must not edit it. '當前階段' also needs updating: it doesn't mention the S14 cross-repo skill unification, and the START 並行讀 / END Smart 合併 work it lists has no checklist item."
+      "suggestion": "Autoresearch 沒達到自己的成功標準「每日掃描覆蓋所有專案」，連週評管線本身都有 bug。review.py:65 的 `[next(f) for _ in range(30) if f]` 遇到不足 30 行的檔案會丟 StopIteration，錯誤被吞掉後回傳空字串。所以本週 prompt 裡，除了 AgentCore 以外，16 個專案的 Goals 全部是空的，但 goals.md 檔案其實都在（592–1085 bytes）。另外 sections[-1] 只從前 30 行切，加上各專案 progress.md 排序不一致（SessionHandoff 新的在上，Autoresearch 新的在下），抓到的是舊 session 或被截斷的片段，例如 SessionHandoff 抓到 #13 而不是 #14，ResearchHub 抓到 #1。這個 bug 在 review-2026-11-30 已經回報，兩週後還沒修，也沒進 checklist。建議依序處理：(1) checklist 加入修 _read_file（改用 readlines()[:N]）和用 session 編號取最新一筆；(2) 加入 skill-production-monitoring 的實作項目；(3) 把 plans/eval-optimization-loop.md 標記為 archived。"
     },
     {
-      "project": "AgentCore",
+      "project": "SessionHandoff",
       "status": "drifted",
-      "suggestion": "The core purpose requires every frontend to connect through a standard WebSocket API, but AvatarPlan's frontend uses a vite proxy to :8200 (REST). The checkli</pre>
+      "suggestion": "成功標準「END 時自動匯出知識到 ResearchHub/inbox，零遺漏」（goals.md:10）在 2026-04-18 移除匯出後就不成立了，已經持續 8 個月。應該在 checklist 加入替代通道，例如 END 時寫一份精簡知識摘要到 inbox，或由 ResearchHub 主動拉 progress.md 的互動學習段落。如果移除匯出是 Katy 刻</pre>
 </div>
 
 <script>
